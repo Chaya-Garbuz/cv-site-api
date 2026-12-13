@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="CV.Api/CV.Api.csproj" />
+  <Project Path="CV.Service/CV.Service.csproj" />
+</Solution>
